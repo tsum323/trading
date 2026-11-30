@@ -17,3 +17,4 @@
 {"signalId":"random-entry@0.1.0:BTC/USDT:4h:1795939200000","symbol":"BTC/USDT","direction":"long","createdAt":1795939200000,"reason":"risk-cap","drawdown":-0.036312010920818816,"recordedAt":1795939383509,"mode":"live"}
 {"signalId":"random-entry@0.1.0:XRP/USDT:4h:1795953600000","symbol":"XRP/USDT","direction":"short","createdAt":1795953600000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1795953808961,"mode":"live"}
 {"signalId":"random-entry@0.1.0:BNB/USDT:4h:1796025600000","symbol":"BNB/USDT","direction":"long","createdAt":1796025600000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796025782040,"mode":"live"}
+{"signalId":"random-entry@0.1.0:XRP/USDT:4h:1796054400000","symbol":"XRP/USDT","direction":"short","createdAt":1796054400000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796054612313,"mode":"live"}
