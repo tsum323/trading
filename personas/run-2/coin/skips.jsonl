@@ -20,3 +20,4 @@
 {"signalId":"random-entry@0.1.0:XRP/USDT:4h:1796054400000","symbol":"XRP/USDT","direction":"short","createdAt":1796054400000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796054612313,"mode":"live"}
 {"signalId":"random-entry@0.1.0:XRP/USDT:4h:1796068800000","symbol":"XRP/USDT","direction":"long","createdAt":1796068800000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796069014441,"mode":"live"}
 {"signalId":"random-entry@0.1.0:DOGE/USDT:4h:1796097600000","symbol":"DOGE/USDT","direction":"short","createdAt":1796097600000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796097786658,"mode":"live"}
+{"signalId":"random-entry@0.1.0:TRX/USDT:4h:1796155200000","symbol":"TRX/USDT","direction":"short","createdAt":1796155200000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796155398084,"mode":"live"}
