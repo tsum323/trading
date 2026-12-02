@@ -17,3 +17,7 @@
 {"signalId":"mean-reversion@0.1.0+bandWidth=2.5,rsiLow=25,rsiHigh=75:BNB/USDT:1h:1794542400000","skillId":"reversion-1h-deep","symbol":"BNB/USDT","direction":"long","r":-1.012807763972916,"reasons":["against-trend","instant"],"at":1794628978909}
 {"signalId":"mean-reversion@0.1.0+bandWidth=2.5,rsiLow=25,rsiHigh=75:BNB/USDT:1h:1794549600000","skillId":"reversion-1h-deep","symbol":"BNB/USDT","direction":"long","r":-1.0116659863140376,"reasons":["against-trend"],"at":1794636192793}
 {"signalId":"crowding@0.1.0:AVAX/USDT:4h:1794499200000","skillId":"crowding-4h","symbol":"AVAX/USDT","direction":"long","r":-1.0087280221579673,"reasons":["against-trend"],"at":1795104180126}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:BNB/USDT:4h:1795190400000","skillId":"breakout-4h-24","symbol":"BNB/USDT","direction":"short","r":-1.005280425604681,"reasons":[],"at":1796227386850}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:ETH/USDT:4h:1795190400000","skillId":"breakout-4h-24","symbol":"ETH/USDT","direction":"short","r":-1.0039170455344415,"reasons":[],"at":1796227386850}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:TRX/USDT:4h:1795190400000","skillId":"breakout-4h-24","symbol":"TRX/USDT","direction":"short","r":-1.031825674564481,"reasons":["noise-stop"],"at":1796227386850}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:XRP/USDT:4h:1795190400000","skillId":"breakout-4h-24","symbol":"XRP/USDT","direction":"short","r":-1.0038898625638022,"reasons":[],"at":1796227386850}
