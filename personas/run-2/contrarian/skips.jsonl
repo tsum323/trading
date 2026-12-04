@@ -57,3 +57,4 @@
 {"signalId":"mean-reversion@0.1.0:BTC/USDT:1h:1796302800000","symbol":"BTC/USDT","direction":"long","createdAt":1796302800000,"reason":"daily-stop","drawdown":-0.08556638518103499,"recordedAt":1796303008058,"mode":"live"}
 {"signalId":"mean-reversion@0.1.0:XRP/USDT:1h:1796302800000","symbol":"XRP/USDT","direction":"long","createdAt":1796302800000,"reason":"daily-stop","drawdown":-0.08556638518103499,"recordedAt":1796303008058,"mode":"live"}
 {"signalId":"mean-reversion@0.1.0:TRX/USDT:1h:1796364000000","symbol":"TRX/USDT","direction":"long","createdAt":1796364000000,"reason":"daily-stop","drawdown":-0.08644011622699665,"recordedAt":1796364199403,"mode":"live"}
+{"signalId":"mean-reversion@0.1.0:BTC/USDT:1h:1796410800000","symbol":"BTC/USDT","direction":"long","createdAt":1796410800000,"reason":"not-worth","drawdown":0,"rewardRisk":1.4311105013456857,"costShare":0.045932198339185513,"recordedAt":1796410999647,"mode":"live"}
