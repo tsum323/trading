@@ -1,0 +1,2 @@
+{"signalId":"donchian-breakout-oi@0.1.0+timeframe=4h+oi7d:ETH/USDT:4h:1796428800000","symbol":"ETH/USDT","direction":"short","createdAt":1796428800000,"reason":"risk-cap","drawdown":0,"recordedAt":1796429012167,"mode":"live"}
+{"signalId":"donchian-breakout-oi@0.1.0+timeframe=4h+oi7d:LINK/USDT:4h:1796428800000","symbol":"LINK/USDT","direction":"short","createdAt":1796428800000,"reason":"risk-cap","drawdown":0,"recordedAt":1796429012167,"mode":"live"}
