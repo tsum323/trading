@@ -89,3 +89,4 @@
 {"signalId":"mean-reversion@0.1.0:SOL/USDT:1h:1796436000000","symbol":"SOL/USDT","direction":"long","createdAt":1796436000000,"reason":"daily-stop","drawdown":-0.11552483662803137,"recordedAt":1796436205222,"mode":"live"}
 {"signalId":"mean-reversion@0.1.0:XRP/USDT:1h:1796436000000","symbol":"XRP/USDT","direction":"long","createdAt":1796436000000,"reason":"daily-stop","drawdown":-0.11552483662803137,"recordedAt":1796436205222,"mode":"live"}
 {"signalId":"mean-reversion@0.1.0:TRX/USDT:1h:1796439600000","symbol":"TRX/USDT","direction":"long","createdAt":1796439600000,"reason":"daily-stop","drawdown":-0.11552483662803137,"recordedAt":1796439799655,"mode":"live"}
+{"signalId":"mean-reversion@0.1.0:ETH/USDT:1h:1796475600000","symbol":"ETH/USDT","direction":"long","createdAt":1796475600000,"reason":"daily-stop","drawdown":-0.11552483662803137,"recordedAt":1796475808544,"mode":"live"}
