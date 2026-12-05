@@ -4,8 +4,8 @@
   "trusted": [
     "breakout-4h-oi",
     "breakout-4h-48",
-    "breakout-4h-wide",
     "breakout-4h-96",
+    "breakout-4h-wide",
     "breakout-4h-24"
   ],
   "lastDay": "2026-12-05"

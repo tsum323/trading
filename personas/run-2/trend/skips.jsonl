@@ -20,3 +20,5 @@
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h:TRX/USDT:4h:1796428800000","symbol":"TRX/USDT","direction":"short","createdAt":1796428800000,"reason":"risk-cap","drawdown":0,"recordedAt":1796429011881,"mode":"live"}
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h:XRP/USDT:4h:1796428800000","symbol":"XRP/USDT","direction":"short","createdAt":1796428800000,"reason":"risk-cap","drawdown":0,"recordedAt":1796429011881,"mode":"live"}
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h:TRX/USDT:4h:1796457600000","symbol":"TRX/USDT","direction":"short","createdAt":1796457600000,"reason":"risk-cap","drawdown":0,"recordedAt":1796457803385,"mode":"live"}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h:DOGE/USDT:4h:1796486400000","symbol":"DOGE/USDT","direction":"short","createdAt":1796486400000,"reason":"risk-cap","drawdown":0,"recordedAt":1796486595011,"mode":"live"}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h:ETH/USDT:4h:1796486400000","symbol":"ETH/USDT","direction":"short","createdAt":1796486400000,"reason":"risk-cap","drawdown":0,"recordedAt":1796486595011,"mode":"live"}
