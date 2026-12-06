@@ -22,3 +22,4 @@
 {"signalId":"random-entry@0.1.0:DOGE/USDT:4h:1796097600000","symbol":"DOGE/USDT","direction":"short","createdAt":1796097600000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796097786658,"mode":"live"}
 {"signalId":"random-entry@0.1.0:TRX/USDT:4h:1796155200000","symbol":"TRX/USDT","direction":"short","createdAt":1796155200000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796155398084,"mode":"live"}
 {"signalId":"random-entry@0.1.0:DOGE/USDT:4h:1796212800000","symbol":"DOGE/USDT","direction":"short","createdAt":1796212800000,"reason":"risk-cap","drawdown":-0.03794453600131187,"recordedAt":1796212996081,"mode":"live"}
+{"signalId":"random-entry@0.1.0:TRX/USDT:4h:1796529600000","symbol":"TRX/USDT","direction":"short","createdAt":1796529600000,"reason":"risk-cap","drawdown":-0.027543944848239077,"recordedAt":1796529800493,"mode":"live"}
