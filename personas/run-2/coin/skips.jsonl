@@ -26,3 +26,5 @@
 {"signalId":"random-entry@0.1.0:TRX/USDT:4h:1796558400000","symbol":"TRX/USDT","direction":"long","createdAt":1796558400000,"reason":"risk-cap","drawdown":-0.027543944848239077,"recordedAt":1796558449339,"mode":"live"}
 {"signalId":"random-entry@0.1.0:BTC/USDT:4h:1796587200000","symbol":"BTC/USDT","direction":"long","createdAt":1796587200000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796587399252,"mode":"live"}
 {"signalId":"random-entry@0.1.0:TRX/USDT:4h:1796601600000","symbol":"TRX/USDT","direction":"short","createdAt":1796601600000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796601803726,"mode":"live"}
+{"signalId":"random-entry@0.1.0:AVAX/USDT:4h:1796616000000","symbol":"AVAX/USDT","direction":"long","createdAt":1796616000000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796616191959,"mode":"live"}
+{"signalId":"random-entry@0.1.0:DOGE/USDT:4h:1796616000000","symbol":"DOGE/USDT","direction":"long","createdAt":1796616000000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796616191959,"mode":"live"}
