@@ -31,3 +31,4 @@
 {"signalId":"random-entry@0.1.0:AVAX/USDT:4h:1796673600000","symbol":"AVAX/USDT","direction":"long","createdAt":1796673600000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796673817262,"mode":"live"}
 {"signalId":"random-entry@0.1.0:BNB/USDT:4h:1796731200000","symbol":"BNB/USDT","direction":"long","createdAt":1796731200000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796731414128,"mode":"live"}
 {"signalId":"random-entry@0.1.0:BTC/USDT:4h:1796774400000","symbol":"BTC/USDT","direction":"long","createdAt":1796774400000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796774613931,"mode":"live"}
+{"signalId":"random-entry@0.1.0:BTC/USDT:4h:1796817600000","symbol":"BTC/USDT","direction":"long","createdAt":1796817600000,"reason":"risk-cap","drawdown":-0.03688704174742108,"recordedAt":1796817821322,"mode":"live"}
