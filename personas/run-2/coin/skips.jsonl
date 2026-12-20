@@ -39,3 +39,4 @@
 {"signalId":"random-entry@0.1.0:ETH/USDT:4h:1797408000000","symbol":"ETH/USDT","direction":"short","createdAt":1797408000000,"reason":"risk-cap","drawdown":-0.06138291908330007,"recordedAt":1797408219885,"mode":"live"}
 {"signalId":"random-entry@0.1.0:LINK/USDT:4h:1797451200000","symbol":"LINK/USDT","direction":"long","createdAt":1797451200000,"reason":"risk-cap","drawdown":-0.06138291908330007,"recordedAt":1797451402630,"mode":"live"}
 {"signalId":"random-entry@0.1.0:DOGE/USDT:4h:1797753600000","symbol":"DOGE/USDT","direction":"short","createdAt":1797753600000,"reason":"risk-cap","drawdown":-0.06300242643651177,"recordedAt":1797753820470,"mode":"live"}
+{"signalId":"random-entry@0.1.0:SOL/USDT:4h:1797768000000","symbol":"SOL/USDT","direction":"short","createdAt":1797768000000,"reason":"risk-cap","drawdown":-0.06300242643651177,"recordedAt":1797768209826,"mode":"live"}
