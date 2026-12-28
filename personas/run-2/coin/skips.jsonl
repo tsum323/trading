@@ -44,3 +44,4 @@
 {"signalId":"random-entry@0.1.0:ADA/USDT:4h:1797825600000","symbol":"ADA/USDT","direction":"long","createdAt":1797825600000,"reason":"risk-cap","drawdown":-0.06300242643651177,"recordedAt":1797825801752,"mode":"live"}
 {"signalId":"random-entry@0.1.0:TRX/USDT:4h:1798228800000","symbol":"TRX/USDT","direction":"long","createdAt":1798228800000,"reason":"risk-cap","drawdown":-0.0799976299269588,"recordedAt":1798229026111,"mode":"live"}
 {"signalId":"random-entry@0.1.0:XRP/USDT:4h:1798430400000","symbol":"XRP/USDT","direction":"long","createdAt":1798430400000,"reason":"risk-cap","drawdown":-0.0799976299269588,"recordedAt":1798430596721,"mode":"live"}
+{"signalId":"random-entry@0.1.0:AVAX/USDT:4h:1798488000000","symbol":"AVAX/USDT","direction":"long","createdAt":1798488000000,"reason":"risk-cap","drawdown":-0.0839492329638376,"recordedAt":1798488212671,"mode":"live"}
