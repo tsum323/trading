@@ -37,3 +37,4 @@
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:ETH/USDT:4h:1797292800000","skillId":"breakout-4h-24","symbol":"ETH/USDT","direction":"short","r":-1.0040487477448725,"reasons":[],"at":1798329811339}
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:AVAX/USDT:4h:1797321600000","skillId":"breakout-4h-24","symbol":"AVAX/USDT","direction":"short","r":-1.0108225658023107,"reasons":[],"at":1798358620537}
 {"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:BNB/USDT:4h:1797321600000","skillId":"breakout-4h-24","symbol":"BNB/USDT","direction":"short","r":-1.0049556118984757,"reasons":["instant"],"at":1798358620537}
+{"signalId":"donchian-breakout@0.1.0+timeframe=4h,channel=24:AVAX/USDT:4h:1797854400000","skillId":"breakout-4h-24","symbol":"AVAX/USDT","direction":"short","r":-1.0122142968088113,"reasons":[],"at":1798891422391}
